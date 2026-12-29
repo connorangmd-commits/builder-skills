@@ -1,0 +1,7 @@
+{
+  "name": "app-security-check",
+  "description": "Check your own web app's code for the security holes that most often reach production",
+  "author": { "name": "connorangmd-commits" },
+  "repository": "https://github.com/connorangmd-commits/builder-skills",
+  "license": "MIT"
+}

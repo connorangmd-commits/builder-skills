@@ -1,0 +1,22 @@
+{
+  "name": "builder-skills",
+  "description": "Skills for building apps with an AI agent: polished interfaces, security checks and good working habits",
+  "owner": { "name": "connorangmd-commits" },
+  "plugins": [
+    {
+      "name": "polished-ui",
+      "source": "./plugins/polished-ui",
+      "description": "Make a page or app screen look designed on purpose, not generated"
+    },
+    {
+      "name": "app-security-check",
+      "source": "./plugins/app-security-check",
+      "description": "Check your own web app's code for the security holes that most often reach production"
+    },
+    {
+      "name": "agent-work-habits",
+      "source": "./plugins/agent-work-habits",
+      "description": "Find real causes, prove changes work, and turn corrections into automatic checks"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "agent-work-habits",
+  "description": "Find real causes, prove changes work, and turn corrections into automatic checks",
+  "author": { "name": "connorangmd-commits" },
+  "repository": "https://github.com/connorangmd-commits/builder-skills",
+  "license": "MIT"
+}
