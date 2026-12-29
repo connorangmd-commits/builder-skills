@@ -22,6 +22,22 @@ check the current position before repeating any line. Dates and exceptions here 
 | Selling online | What must be shown before an order, and the right to cancel | [GOV.UK](https://www.gov.uk/online-and-distance-selling-for-businesses) |
 | Reviews | Fake reviews and hidden payment for reviews are banned, and sites that show reviews must take steps against them | [CMA guidance](https://www.gov.uk/government/publications/fake-reviews) |
 
+## South Africa
+| Subject | Starting point | Official source |
+|---|---|---|
+| Personal data | POPIA. It protects companies' details as well as people's, unlike most countries' laws. Section 18 lists what people must be told | [The Act](https://www.gov.za/documents/protection-personal-information-act), [Information Regulator](https://inforegulator.org.za/) |
+| Information Officer | Every organisation has one, who must be registered with the Regulator before taking up the role | [Information Regulator](https://inforegulator.org.za/) |
+| Software used by other businesses | Usually the customer is the "responsible party" and the software company its "operator". A written contract on security is needed between them (section 21), and the operator tells the customer at once if data may have leaked | [The Act](https://www.gov.za/documents/protection-personal-information-act) |
+| Data kept abroad | Allowed only on certain grounds, such as a law or binding agreement giving similar protection (section 72). Hosting, email, backups and AI services all count | [The Act](https://www.gov.za/documents/protection-personal-information-act) |
+| Leaks | The Regulator and the people affected are told as soon as reasonably possible (section 22) | [Information Regulator](https://inforegulator.org.za/) |
+| Marketing | Messages by email or text need consent, with a narrow exception for existing customers (POPIA section 69). Since 15 April 2026, direct marketers must also register with a national opt-out registry and check their lists against it | [Regulator's statement](https://inforegulator.org.za/wp-content/uploads/2026/04/MEDIA-STATEMENT-REGULATOR-NOTES-PUBLISHED-GAZETTE-OF-THE-CONSUMER-PROTECT-ACT-AMENDMENT-REGULATIONS-2026.pdf) |
+| Access to records | PAIA asks private bodies for a manual, on the website and at the office. The exemption for small businesses is reported to have ended in 2021 | [Information Regulator](https://inforegulator.org.za/) |
+| Selling online | Section 43 of the ECT Act lists what a site must show, including who the seller is and the full price. Section 44 gives many buyers seven days to cancel. The Consumer Protection Act applies beside it, and also covers some small companies as customers | [ECT Act](https://www.gov.za/documents/electronic-communications-and-transactions-act), [Consumer Protection Act](https://www.gov.za/documents/consumer-protection-act) |
+| Tax and accounting records | Tax records: five years from submitting the return, longer in a dispute or audit. Company accounting records: seven years. Keeping electronic tax records outside South Africa needs SARS's permission, so ask where the servers are | [SARS](https://www.sars.gov.za/client-segments/record-keeping/), [Notice 787](https://www.gov.za/sites/default/files/gcis_document/201409/35733gon787.pdf) |
+
+For bookkeeping, tax, stock and payroll software, settle where the records will be hosted before any real customer's data goes in. It
+is hard to change later. Keeping records for years and deleting personal details on time pull against each other: decide which fields fall under which.
+
 ## United States
 Rules come from both federal and state law, and states differ widely.
 

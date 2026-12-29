@@ -41,7 +41,7 @@ From the code and by opening a local copy:
 ## Step 3: Go through the questions
 
 Read `references/questions.md` for the areas that apply, and `references/places.md` for starting points in the European Union, the
-United Kingdom and the United States. The second file shows the date it was checked. Check again: it is a map, not an answer.
+United Kingdom, South Africa and the United States. The second file shows the date it was checked. Check again: it is a map, not an answer.
 For anywhere else, find the national data protection and consumer authorities' own sites.
 
 ## Step 4: Report

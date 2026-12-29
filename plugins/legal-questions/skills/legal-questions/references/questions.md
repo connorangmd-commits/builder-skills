@@ -10,6 +10,12 @@ Answer from the code, not from what the site says about itself.
 - If someone asks for their data, or to be deleted, can that be done? Who does it?
 - Is anything collected in a way people would not expect, such as recordings of what they do on the page?
 
+## Software that other businesses use
+- Whose data is it? Usually the customer decides why it is held and you hold it for them, so you owe them duties too.
+- Is there a written agreement on security, helpers you use, leaks, and handing back or deleting data at the end?
+- In which country is each copy kept, backups and email included? May tax or accounting records leave the customer's country?
+- How long must records be kept by law, and does anything in the app delete them sooner?
+
 ## Cookies and tracking
 - What is stored or read before consent? "Cookies" here includes local storage, pixels and device fingerprints.
 - Is refusing as easy as accepting? Does refusing really stop it? Can people change their mind later?
