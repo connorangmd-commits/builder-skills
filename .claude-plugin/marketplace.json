@@ -1,6 +1,6 @@
 {
   "name": "builder-skills",
-  "description": "Skills for building apps with an AI agent: polished interfaces, security checks and good working habits",
+  "description": "Skills for building apps with an AI agent: design, 3D, security, launch checks and good working habits",
   "owner": { "name": "connorangmd-commits" },
   "plugins": [
     {
@@ -17,6 +17,31 @@
       "name": "agent-work-habits",
       "source": "./plugins/agent-work-habits",
       "description": "Find real causes, prove changes work, and turn corrections into automatic checks"
+    },
+    {
+      "name": "realistic-3d",
+      "source": "./plugins/realistic-3d",
+      "description": "Make a real-time 3D scene look real, one layer at a time"
+    },
+    {
+      "name": "faster-3d",
+      "source": "./plugins/faster-3d",
+      "description": "Find out why a 3D scene is slow and fix that cause"
+    },
+    {
+      "name": "launch-readiness",
+      "source": "./plugins/launch-readiness",
+      "description": "Check that an app is ready for real people to depend on, sized to the app"
+    },
+    {
+      "name": "legal-questions",
+      "source": "./plugins/legal-questions",
+      "description": "Find the legal questions an app raises before launch, with official sources. Not legal advice"
+    },
+    {
+      "name": "learn-from-video",
+      "source": "./plugins/learn-from-video",
+      "description": "Turn a video or reel into notes that can be trusted and acted on"
     }
   ]
 }

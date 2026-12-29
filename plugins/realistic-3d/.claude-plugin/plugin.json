@@ -1,0 +1,7 @@
+{
+  "name": "realistic-3d",
+  "description": "Make a real-time 3D scene look real, one layer at a time",
+  "author": { "name": "connorangmd-commits" },
+  "repository": "https://github.com/connorangmd-commits/builder-skills",
+  "license": "MIT"
+}

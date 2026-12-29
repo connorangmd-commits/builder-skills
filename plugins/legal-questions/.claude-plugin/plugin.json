@@ -1,0 +1,7 @@
+{
+  "name": "legal-questions",
+  "description": "Find the legal questions an app raises before launch, with official sources. Not legal advice",
+  "author": { "name": "connorangmd-commits" },
+  "repository": "https://github.com/connorangmd-commits/builder-skills",
+  "license": "MIT"
+}

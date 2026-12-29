@@ -1,0 +1,7 @@
+{
+  "name": "faster-3d",
+  "description": "Find out why a 3D scene is slow and fix that cause",
+  "author": { "name": "connorangmd-commits" },
+  "repository": "https://github.com/connorangmd-commits/builder-skills",
+  "license": "MIT"
+}

@@ -8,6 +8,11 @@ reads when the work calls for it.
 | [polished-ui](plugins/polished-ui/skills/polished-ui/SKILL.md) | Makes a page or screen look designed on purpose, not generated | "This page looks AI-made, fix it" |
 | [app-security-check](plugins/app-security-check/skills/app-security-check/SKILL.md) | Reads your app's code for common security holes and reports each with evidence and a fix | "Check my app before I launch" |
 | [agent-work-habits](plugins/agent-work-habits/skills/agent-work-habits/SKILL.md) | Finds real causes, proves changes work, and turns corrections into automatic checks | "It broke again, find out why" |
+| [realistic-3d](plugins/realistic-3d/skills/realistic-3d/SKILL.md) | Makes a 3D scene look real, one layer at a time, with before and after pictures | "This scene looks fake" |
+| [faster-3d](plugins/faster-3d/skills/faster-3d/SKILL.md) | Finds what is slowing a 3D scene down, then fixes that | "Fix the lag" |
+| [launch-readiness](plugins/launch-readiness/skills/launch-readiness/SKILL.md) | Finds the gaps that would hurt most once real people depend on your app | "Is this ready to launch?" |
+| [legal-questions](plugins/legal-questions/skills/legal-questions/SKILL.md) | Lists the legal questions your app raises, with official sources. Not legal advice | "Do I need a cookie banner?" |
+| [learn-from-video](plugins/learn-from-video/skills/learn-from-video/SKILL.md) | Turns a video or reel into notes you can trust and use | "Watch this, can we use it?" |
 
 ## Install
 
@@ -18,6 +23,11 @@ claude plugin marketplace add connorangmd-commits/builder-skills
 claude plugin install polished-ui@builder-skills
 claude plugin install app-security-check@builder-skills
 claude plugin install agent-work-habits@builder-skills
+claude plugin install realistic-3d@builder-skills
+claude plugin install faster-3d@builder-skills
+claude plugin install launch-readiness@builder-skills
+claude plugin install legal-questions@builder-skills
+claude plugin install learn-from-video@builder-skills
 ```
 
 Install only the ones you want. To copy one by hand, put the folder that holds its `SKILL.md` into `.claude/skills/` in
@@ -29,6 +39,7 @@ The skills hold text only: no scripts, no downloads and nothing that runs by its
 
 - `app-security-check` is for code you own or have permission to test. It finds common problems. It does not replace a
   professional security test.
+- `legal-questions` finds questions, not answers. Laws change and differ by country: ask a lawyer where it matters.
 - An agent can be wrong. Read what it reports before acting on it.
 
 ## Credits and licence

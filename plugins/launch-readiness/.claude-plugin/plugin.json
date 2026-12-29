@@ -1,0 +1,7 @@
+{
+  "name": "launch-readiness",
+  "description": "Check that an app is ready for real people to depend on, sized to the app",
+  "author": { "name": "connorangmd-commits" },
+  "repository": "https://github.com/connorangmd-commits/builder-skills",
+  "license": "MIT"
+}

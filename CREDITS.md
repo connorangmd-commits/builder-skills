@@ -18,4 +18,14 @@ in the skill is from [OWASP](https://owasp.org/).
 [Nick Saraev](https://www.instagram.com/reel/DgP6f32vdxA/), and two more posts
 ([1](https://www.instagram.com/reel/Dhgbz-lhdFE/), [2](https://www.instagram.com/reel/DgwJk9zvRnI/)).
 
+**realistic-3d:** posts [1](https://www.instagram.com/reel/Dhf3XqfPsa_/), [2](https://www.instagram.com/reel/DhgBoAOhNxM/), [3](https://www.instagram.com/reel/Dhgor-LIVXm/), [4](https://www.instagram.com/reel/DhZ-atpKWaC/), [5](https://www.instagram.com/reel/Dhg3d4nRQGd/), [6](https://www.instagram.com/reel/Dhg21ELAMTC/), [7](https://www.instagram.com/reel/Dhg7CsAu4z3/), [8](https://www.instagram.com/reel/DhgmIebJ6FT/), [9](https://www.instagram.com/reel/Dhee0CBwTiI/).
+
+**faster-3d:** post [1](https://www.instagram.com/reel/Dha2gwVzMCY/).
+
+**launch-readiness:** posts [1](https://www.instagram.com/reel/DfdtXLfAim5/), [2](https://www.instagram.com/reel/DeeR2JyNrx-/), [3](https://www.instagram.com/reel/Dha1yeTsQk0/). Guidance linked in the skill is from Amazon, Google and Stripe.
+
+**legal-questions:** posts [1](https://www.instagram.com/reel/DfqOgGco3yg/), [2](https://www.instagram.com/reel/DgfuEejyaTn/), [3](https://www.instagram.com/reel/DgK4AoEI0KG/). The rules come from the official pages linked in the skill.
+
+**learn-from-video:** post [1](https://www.instagram.com/reel/Dg3Lt6BqACy/), which uses claude-video.
+
 If you made one of these and would like the credit changed or removed, please open an issue.

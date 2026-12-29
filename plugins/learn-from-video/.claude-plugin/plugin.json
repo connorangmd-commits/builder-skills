@@ -1,0 +1,7 @@
+{
+  "name": "learn-from-video",
+  "description": "Turn a video or reel into notes that can be trusted and acted on",
+  "author": { "name": "connorangmd-commits" },
+  "repository": "https://github.com/connorangmd-commits/builder-skills",
+  "license": "MIT"
+}
