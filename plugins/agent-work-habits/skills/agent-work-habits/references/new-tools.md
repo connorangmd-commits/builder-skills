@@ -16,6 +16,10 @@ Read these first: hooks, install scripts (`postinstall`, `setup`, `install.sh`),
 not text. A skill made only of instructions needs no `.exe` or `.dll`. Text in a skill is also a risk: look for instructions
 to fetch and run something, hide an action or send data.
 
+Then find out what its installer changes: rules files, settings, hooks on every command, the search path. Choose the narrowest option,
+keep a copy of the settings first, and compare afterwards. Look for anything that updates itself or downloads the newest version
+when it cannot find the program, because that undoes the check.
+
 ## 3. What can it reach, and what does it send?
 - Which files, accounts and sites? Does it want browser cookies or a login?
 - Does the project's code go to another company? Is usage reporting on by default, and how is it turned off?
@@ -26,8 +30,19 @@ Licence, recent fixes, published security faults and the version that fixes them
 fixes them is a better sign than one that never mentions any.
 
 ## 5. Try it small
-Pin the version you read. Install for one project, not everywhere. Use made-up data first. Ask before each use of anything
-that sends, spends or deletes. Remove it if it does not help.
+Pin the version you read, and be wary of one released in the last few days. Check the download against the published fingerprint. Install for one project, not everywhere. Use made-up data first. Ask before each use of anything
+that sends, spends or deletes. Write down how to turn it off.
+
+## 6. Does it earn its place?
+A tool that promises to save tokens, time or money also costs some: text loaded into every session, a delay on every command,
+answers to double-check. The maker's figures come from the maker's tests, so try it on your own work:
+
+1. Pick two or three real questions or tasks whose right answer you know.
+2. Do each with and without it. Compare the result first, then the size and the time.
+3. Note what it got wrong or missed. A shorter answer that leaves out the main file is not a saving.
+
+Keep it, limit it to what it does well, or remove it. Before adding any tool to save tokens, try what is free: a new session for each
+task, a short rules file, and turning off tools nobody uses.
 
 ## Verdict
 Give one of **use**, **use with these limits**, **avoid** or **could not check**, with the reason, the address, the version and

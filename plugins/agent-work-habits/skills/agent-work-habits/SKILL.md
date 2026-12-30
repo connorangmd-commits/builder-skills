@@ -1,6 +1,6 @@
 ---
 name: agent-work-habits
-description: Working habits that keep a project healthy when an AI agent writes much of the code - find the real cause before fixing, prove a change works, turn each correction into an automatic check, save working versions, and keep sessions and rules files small. Use it when setting up a project for agent work, when the same mistake keeps coming back, when a fix did not hold, when the person says "you keep doing this", "it broke again" or "stop doing that", when starting a large or ambitious change, or when a CLAUDE.md or AGENTS.md has grown long.
+description: Working habits that keep a project healthy when an AI agent writes much of the code - find the real cause before fixing, prove a change works, turn each correction into an automatic check, save working versions, check new tools before installing them, and keep sessions and rules files small. Use it when setting up a project for agent work, when the same mistake keeps coming back, when a fix did not hold, when the person says "you keep doing this", "it broke again" or "stop doing that", when starting a large or ambitious change, before installing a plugin, skill, connector or package ("is this safe?", "should I install this?", "which tools save tokens?"), or when a CLAUDE.md or AGENTS.md has grown long.
 license: MIT
 ---
 
