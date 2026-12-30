@@ -38,19 +38,24 @@ person correct them. Where it is shown decides the shape: upright 1080 x 1920 fo
 
 ## Step 3: Make it
 
-Use what the project already has. A browser test tool that records the screen may be all a demonstration needs.
+Use what the project already has. A browser test tool that records the screen, with FFmpeg for the cuts and Whisper for the captions, is enough for most videos.
 
 | Need | Tool | Know first |
 |---|---|---|
 | Cut, join, resize, mix sound | [FFmpeg](https://ffmpeg.org/) | Works on the PC |
 | Captions from speech | [Whisper](https://github.com/openai/whisper) | Works on the PC. Correct names and numbers by hand |
-| Moving text and graphics | [HyperFrames](https://github.com/heygen-com/hyperframes) | Usage reports are on: set `HYPERFRAMES_NO_TELEMETRY=1`. Render on the PC, not in its cloud |
-| Launch clip from a project | [brag](https://github.com/latent-spaces/brag) | Uses HyperFrames. Check that what it shows is true |
-| Hand-painted cartoon, shot by shot | [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | Draw your own characters |
-| One drawing that blinks and talks | [Mesh Avatar Studio](https://github.com/shinshin86/mesh-avatar-studio) | Only drawings you may use |
-| Drawing split into layers | [See-through](https://github.com/shitagaki-lab/see-through) | Made for anime characters. Needs a strong graphics card |
 
-These are other people's projects: read the current instructions and licence, and ask before installing.
+Only when those cannot make a shot the storyboard needs, choose **one** of these. Say why it is needed and ask first:
+
+| Need | Tool | Limits |
+|---|---|---|
+| Moving text and graphics | [HyperFrames](https://github.com/heygen-com/hyperframes) | Usage reports are on: set `HYPERFRAMES_NO_TELEMETRY=1`. Render on the PC, not in its cloud. Do not let it read the Claude sign-in (`--allow`) |
+| Launch clip from a project | [brag](https://github.com/latent-spaces/brag) | Uses HyperFrames, so the same limits. Made-up data on screen. Check that what it shows is true |
+| Hand-painted cartoon, shot by shot | [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | **Not fully checked.** Draw your own characters |
+| One drawing that blinks and talks | [Mesh Avatar Studio](https://github.com/shinshin86/mesh-avatar-studio) | **Not fully checked.** Only drawings you may use |
+| Drawing split into layers | [See-through](https://github.com/shitagaki-lab/see-through) | **Not fully checked.** Made for anime characters. Needs a strong graphics card |
+
+These are other people's projects: read the current instructions and licence, and ask before installing. Do not install one marked not fully checked until its code has been read.
 
 **One rough version first**, small and quick, to judge timing. Fix the storyboard, not the render. Then one shot at a time, so that a change does not mean starting again.
 

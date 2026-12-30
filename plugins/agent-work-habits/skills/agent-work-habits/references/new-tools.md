@@ -47,3 +47,11 @@ task, a short rules file, and turning off tools nobody uses.
 ## Verdict
 Give one of **use**, **use with these limits**, **avoid** or **could not check**, with the reason, the address, the version and
 the date. Say what was read and what was not. Reading public files is not proof of safety.
+
+What each verdict means afterwards:
+- **Use:** for the job it was checked for, at the version checked.
+- **Use with these limits:** never the default. First try what the project already has. Reach for the tool only when that falls short, for
+  the one job it does well, and ask first. Write the limits beside its name wherever a skill or rules file mentions it.
+- **Avoid:** take it out completely: uninstall it, remove its hooks and settings, and delete it from every skill and rules file. Keep one
+  line in private notes saying why, so nobody brings it back by mistake.
+- **Could not check:** do not install it. Where it is named, mark it as not checked until its code has been read.

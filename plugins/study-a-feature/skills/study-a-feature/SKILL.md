@@ -63,9 +63,9 @@ Then, in plain words: the idea in two sentences, the clever part, what it depend
 
 Often one part of the idea is enough. Say so when a smaller version would do.
 
-## A tool for programs without readable code
+## Last resort: programs without readable code
 
-[rea](https://github.com/morluto/rea) (MIT) helps agents trace features in compiled programs. It can run and attach to programs with full access to the PC. Use it only on software you own or may inspect, on a machine you can afford to lose, and ask before installing.
+Tracing by use (step 2) answers most questions. Only if it cannot, and the answer is worth the risk: [rea](https://github.com/morluto/rea) (MIT) helps agents trace features in compiled programs. It can run and attach to programs with full access to the PC. Use it only on software you own or may inspect, on a machine you can afford to lose, and ask before installing.
 
 ## Report
 

@@ -9,11 +9,12 @@ Contents: 1 Secrets, 2 Access, 3 Money and quantities, 4 Untrusted input, 5 Uplo
   `VITE_` and the like) into the page. Search the built output too.
 - `.env` files are ignored by Git, and were never committed earlier.
 - Keys have the least power they need, and test and live keys are separate.
-- A scanner finds what reading misses. [Betterleaks](https://github.com/betterleaks/betterleaks) (MIT) scans a
+- A scanner finds what reading misses. Use the one the project or its Git host already has. If there is none, scan once before a launch or
+  before making a repository public, not on every change. [Betterleaks](https://github.com/betterleaks/betterleaks) (MIT) scans a
   folder or a Git history. GitHub offers [secret scanning](https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning).
-  Ask before installing anything, use version 2 or later from that address, and keep found secrets out of the chat and
+  Ask before installing anything, use version 2.0.3 or later from that address, and keep found secrets out of the chat and
   the report. A plain scan of a folder stays on the computer. The `--validate` (`-v`) and `--analyze` (`-a`) options can send
-  each key found to its provider, and `revoke` cancels one: use those only when the owner of the keys asks.
+  each key found to its provider, and `revoke` cancels one: do not use them.
 
 ## 2. Access
 The most common serious fault. ([OWASP](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html))

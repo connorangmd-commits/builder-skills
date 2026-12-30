@@ -42,9 +42,11 @@ Give it the names it will meet to improve the spelling: `--initial_prompt "Playw
 
 It can make up words during silence or music. Drop lines that match nothing on the screen.
 
-## A ready-made skill
+## A ready-made skill, for large batches only
+The steps above are enough for a few videos. Consider this only when there are too many to do that way, and ask before installing.
+
 [claude-video](https://github.com/bradautomates/claude-video) (MIT) does the fetching, stills and transcript for Claude Code. Read its
-current instructions first. Choose captions only or its local transcript: its other choices send sound or video to outside companies. Do not
+current instructions first. Choose captions only or its local transcript: its other choices send sound or video to outside companies. Never
 give it browser cookies.
 
 ## Without any tools
