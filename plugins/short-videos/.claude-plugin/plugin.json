@@ -1,0 +1,7 @@
+{
+  "name": "short-videos",
+  "description": "Plan and make a short demonstration, launch clip, explainer or cartoon",
+  "author": { "name": "connorangmd-commits" },
+  "repository": "https://github.com/connorangmd-commits/builder-skills",
+  "license": "MIT"
+}

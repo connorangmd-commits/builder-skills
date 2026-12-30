@@ -1,0 +1,7 @@
+{
+  "name": "review-panel",
+  "description": "Several separate reviewers look for reasons to reject your work, then the proven faults are fixed",
+  "author": { "name": "connorangmd-commits" },
+  "repository": "https://github.com/connorangmd-commits/builder-skills",
+  "license": "MIT"
+}

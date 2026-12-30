@@ -1,0 +1,7 @@
+{
+  "name": "make-a-game",
+  "description": "Build a game in small playable steps, tested by automatic players",
+  "author": { "name": "connorangmd-commits" },
+  "repository": "https://github.com/connorangmd-commits/builder-skills",
+  "license": "MIT"
+}

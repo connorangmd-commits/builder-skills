@@ -1,0 +1,7 @@
+{
+  "name": "study-a-feature",
+  "description": "Work out how one feature really works, with evidence, then write your own",
+  "author": { "name": "connorangmd-commits" },
+  "repository": "https://github.com/connorangmd-commits/builder-skills",
+  "license": "MIT"
+}

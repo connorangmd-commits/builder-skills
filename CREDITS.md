@@ -28,4 +28,12 @@ in the skill is from [OWASP](https://owasp.org/).
 
 **learn-from-video:** post [1](https://www.instagram.com/reel/Dg3Lt6BqACy/), which uses claude-video.
 
+**short-videos:** posts [1](https://www.instagram.com/reel/Dhgy0jlKHa7/), [2](https://www.instagram.com/reel/DhfWu0foR_s/), [3](https://www.instagram.com/reel/Dezc4qeimex/).
+
+**make-a-game:** posts [1](https://www.instagram.com/reel/Dhga8ELheYp/), [2](https://www.instagram.com/reel/DgvG6T6K7kN/), [3](https://www.instagram.com/reel/DhfrJOptEQH/), [4](https://www.instagram.com/reel/Dha1yeTsQk0/).
+
+**review-panel:** post [1](https://www.instagram.com/reel/DfayoSMjHMv/).
+
+**study-a-feature:** post [1](https://www.instagram.com/reel/DeqOspGMGVA/).
+
 If you made one of these and would like the credit changed or removed, please open an issue.

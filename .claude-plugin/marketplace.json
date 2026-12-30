@@ -42,6 +42,26 @@
       "name": "learn-from-video",
       "source": "./plugins/learn-from-video",
       "description": "Turn a video or reel into notes that can be trusted and acted on"
+    },
+    {
+      "name": "short-videos",
+      "source": "./plugins/short-videos",
+      "description": "Plan and make a short demonstration, launch clip, explainer or cartoon"
+    },
+    {
+      "name": "make-a-game",
+      "source": "./plugins/make-a-game",
+      "description": "Build a game in small playable steps, tested by automatic players"
+    },
+    {
+      "name": "review-panel",
+      "source": "./plugins/review-panel",
+      "description": "Several separate reviewers look for reasons to reject your work, then the proven faults are fixed"
+    },
+    {
+      "name": "study-a-feature",
+      "source": "./plugins/study-a-feature",
+      "description": "Work out how one feature really works, with evidence, then write your own"
     }
   ]
 }

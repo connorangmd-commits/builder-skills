@@ -13,6 +13,10 @@ reads when the work calls for it.
 | [launch-readiness](plugins/launch-readiness/skills/launch-readiness/SKILL.md) | Finds the gaps that would hurt most once real people depend on your app | "Is this ready to launch?" |
 | [legal-questions](plugins/legal-questions/skills/legal-questions/SKILL.md) | Lists the legal questions your app raises, with official sources. Not legal advice | "Do I need a cookie banner?" |
 | [learn-from-video](plugins/learn-from-video/skills/learn-from-video/SKILL.md) | Turns a video or reel into notes you can trust and use | "Watch this, can we use it?" |
+| [short-videos](plugins/short-videos/skills/short-videos/SKILL.md) | Plans a short video with you, then makes and checks it | "Make a demo video of my app" |
+| [make-a-game](plugins/make-a-game/skills/make-a-game/SKILL.md) | Builds a game in small steps you can play, and lets automatic players find the faults | "Make me a game about boats in fog" |
+| [review-panel](plugins/review-panel/skills/review-panel/SKILL.md) | Has several separate reviewers look for reasons to say no, then fixes what they prove | "Tear this proposal apart" |
+| [study-a-feature](plugins/study-a-feature/skills/study-a-feature/SKILL.md) | Traces how one feature works, with evidence, so you can explain it or build your own | "How do they do that?" |
 
 ## Install
 
@@ -28,6 +32,10 @@ claude plugin install faster-3d@builder-skills
 claude plugin install launch-readiness@builder-skills
 claude plugin install legal-questions@builder-skills
 claude plugin install learn-from-video@builder-skills
+claude plugin install short-videos@builder-skills
+claude plugin install make-a-game@builder-skills
+claude plugin install review-panel@builder-skills
+claude plugin install study-a-feature@builder-skills
 ```
 
 Install only the ones you want. To copy one by hand, put the folder that holds its `SKILL.md` into `.claude/skills/` in
