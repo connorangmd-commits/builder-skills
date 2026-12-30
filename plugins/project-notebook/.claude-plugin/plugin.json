@@ -1,0 +1,7 @@
+{
+  "name": "project-notebook",
+  "description": "Keep a small set of linked notes so a new session knows what was decided, tried and learned",
+  "author": { "name": "connorangmd-commits" },
+  "repository": "https://github.com/connorangmd-commits/builder-skills",
+  "license": "MIT"
+}

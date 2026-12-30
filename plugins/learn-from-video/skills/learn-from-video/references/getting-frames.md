@@ -33,7 +33,7 @@ ffmpeg -i in.mp4 -vn -ac 1 -ar 16000 audio.wav
 ```
 
 ## Words from the sound
-[Whisper](https://github.com/openai/whisper) runs on the PC, so nothing is sent away. `small` suits an ordinary PC and `turbo` is
+[Whisper](https://github.com/openai/whisper) runs on your own computer, so nothing is sent away. `small` suits an ordinary computer and `turbo` is
 more accurate if there is room for it.
 ```
 whisper audio.wav --model small --output_format srt

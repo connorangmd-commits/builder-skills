@@ -20,6 +20,7 @@ out.
 | Pulse to confirm | A save or add that worked: one small pulse, and the word changes too |
 | Tick drawn in | Completing a step |
 | Expand the same element | A card that grows into its detail view, so people see where it came from |
+| Grow, do not swap | A button that becomes a panel, or a thumbnail that becomes a picture, changes size in place of vanishing and reappearing |
 | Icon crossfade with a slight blur | Swapping play for pause, copy for copied |
 | Rubber band | Dragging past the end of a list: resistance, then a spring back |
 | Reveal with a mask | An image or heading entering, in place of a plain fade |

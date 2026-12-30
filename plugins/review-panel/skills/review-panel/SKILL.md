@@ -1,6 +1,6 @@
 ---
 name: review-panel
-description: Have several separate reviewers, each in a different role, look for reasons to reject a CV, proposal, page, plan, pitch, policy or design, then fix what they prove without inventing facts. Use it before something important goes out, and whenever someone says "tear this apart", "be brutal", "what would they object to?", "get me several opinions", "would you hire me?", "poke holes in this" or "review this like an investor".
+description: Have several separate reviewers, each in a different role, look for reasons to reject a CV, proposal, page, plan, pitch, policy or design, then fix what they prove without inventing facts. Or put an idea on trial, with a case for, a case against and separate votes. Use it before something important goes out, and whenever someone says "tear this apart", "be brutal", "what would they object to?", "get me several opinions", "would you hire me?", "poke holes in this", "review this like an investor", "is this a good idea?" or "should I build this?".
 license: MIT
 ---
 
@@ -48,6 +48,19 @@ One thing to keep: <quote>
 ```
 
 **No quote, no problem.** Something missing counts if they name where they looked for it. "Nothing serious" is an allowed answer: do not push for faults.
+
+## For a yes or no decision: hold a trial
+
+When the question is "should we do this at all?", one agent asked for its opinion tends to agree with whoever is asking. Arrange a disagreement:
+1. **State the idea** in a few neutral lines: who it is for, what it costs, what would count as success. No hopes, no doubts.
+2. **One argues against, one argues for.** Each uses only the facts given and marks anything assumed.
+3. **Three to five jurors vote apart**, each a different person the idea would touch, such as a customer, a rival, whoever maintains it. They read both sides and not each
+   other's votes. Each gives a vote, the reason, and the strongest point **against their own vote**.
+4. **A judge decides** yes, no or not yet, from the reasons and not the count, and names the cheapest test that would settle the biggest doubt.
+
+The doubt raised by jurors on both sides is usually the real one. Test that first, with a small trial, a few phone calls or a page to sign up on.
+
+Say plainly that this is one model playing every part. Its jurors share its blind spots, so nine votes to two is not a survey of nine people. The cost warning above applies.
 
 ## Step 4: Weigh them
 

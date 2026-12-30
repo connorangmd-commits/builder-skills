@@ -62,6 +62,16 @@
       "name": "study-a-feature",
       "source": "./plugins/study-a-feature",
       "description": "Work out how one feature really works, with evidence, then write your own"
+    },
+    {
+      "name": "project-notebook",
+      "source": "./plugins/project-notebook",
+      "description": "Keep a small set of linked notes so a new session knows what was decided, tried and learned"
+    },
+    {
+      "name": "weekly-jobs-to-skills",
+      "source": "./plugins/weekly-jobs-to-skills",
+      "description": "Find the work you repeat, turn it into skills tested on real examples, and improve them when you correct them"
     }
   ]
 }

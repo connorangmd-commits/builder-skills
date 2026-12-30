@@ -1,6 +1,6 @@
 ---
 name: polished-ui
-description: Make a web page, app screen or component look designed on purpose, not generated. Use it whenever you build, restyle or review a user interface, and whenever someone says a page looks generic, AI-made, vibe coded, cluttered, cheap, flat or "off", asks for it to look more professional, modern, cleaner or polished, or wants better animations, transitions or micro-interactions, even if they never say the word design.
+description: Make a web page, app screen or component look designed on purpose, not generated. Use it whenever you build, restyle or review a user interface, and whenever someone says a page looks generic, AI-made, vibe coded, cluttered, cheap, flat or "off", asks for it to look more professional, modern, cleaner or polished, or wants better animations, transitions or micro-interactions, wants a component library or a 3D, scrolling or glass effect, even if they never say the word design.
 license: MIT
 ---
 
@@ -19,6 +19,9 @@ a list to check against.
    guide. These win over everything here. A polished page that ignores the brand is a worse page.
 3. **Say what the page is for**, in one sentence, and what a person should see first. Without that, every
    later choice is decoration.
+
+**Starting a new page?** Ask for two or three sites or pictures the person likes, and what they like about each. Write down the idea to
+borrow ("lots of space and one large photo"), never the page itself. Without this, "make it beautiful" gets the average of everything.
 
 If there are no design rules, propose a small set before restyling: one accent colour, one family of greys,
 one typeface or a pair, a spacing scale and one corner radius. Show it on one screen before spreading it.
@@ -44,6 +47,11 @@ Each step makes the next one easier to judge, so resist starting with colour or 
 
 Take a screenshot after each step that changes the look and compare it with the one before. Stop when a
 change no longer makes the page clearer.
+
+## Libraries and showpiece effects
+
+Read `references/borrowed-parts.md` before adding a component library, copying an effect, or building a 3D, scrolling or glass
+showpiece. In short: one library, restyled; one showpiece to a page; and the page must work without it.
 
 ## The check
 

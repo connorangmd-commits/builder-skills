@@ -68,6 +68,24 @@ Proof: <how we will know it works>
 Keep "before launch" short, five items or so, in order of harm. "Not needed at this size" is useful: it stops the person
 worrying about advice meant for much bigger companies.
 
+## Will people stay?
+
+Offer this when the app has a price, or rivals. It needs no new tools.
+
+**Before launch, learn from rivals' unhappy customers.** Read a few dozen of the lowest reviews of two or three similar products, by hand or through a source that allows it.
+Note the complaint, not the person. Count what comes up most, then try each on this app: does it have the same problem? Fix those that apply. If the app truly
+does better, say so on the page in the words customers use, without naming the rival or claiming more than you can show.
+
+**After launch, learn why people stop.** Someone who opens the payment page and turns back is telling you something. Many payment tools report "cancelled" apart from "failed": treat
+them differently.
+- Ask one question, easy to skip: "What stopped you?" with three or four answers and a space to write.
+- Match the reply to the answer: the smaller plan for price, a real look at the feature for "not sure", help for "it did not work".
+- Ask once. No guilt, no false countdown, no hidden way out. Tricks like these are unkind, and can be unlawful.
+- Look at the answers each week and change the most common cause.
+
+**Going into an app store?** Missing basics are a common reason for being sent back. Have the privacy policy, prices, a working test account and an answer to each reviewer's
+question ready before sending it in ([Apple's rules](https://developer.apple.com/app-store/review/guidelines/)).
+
 ## Also ask
 
 Security, legal and accessibility checks are separate work. Say whether they have been done; do not fold a shallow

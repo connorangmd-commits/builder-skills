@@ -1,0 +1,7 @@
+{
+  "name": "weekly-jobs-to-skills",
+  "description": "Find the work you repeat, turn it into skills that are tested on real examples, and improve them when you correct them",
+  "author": { "name": "connorangmd-commits" },
+  "repository": "https://github.com/connorangmd-commits/builder-skills",
+  "license": "MIT"
+}

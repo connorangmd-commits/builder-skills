@@ -37,6 +37,32 @@ export default [
 `useEffect` is only the example here; ban what your project misuses. The message matters most: it is read at the moment
 of the mistake, so it should say what to do instead. TypeScript files also need the project's usual parser set up.
 
+## Claude Code example: blocking an action
+
+A line that says "never read the secrets file" is a request. A deny rule is applied by the program itself, whatever the agent decides. In
+`.claude/settings.json`:
+
+```json
+{
+  "permissions": {
+    "ask": ["Bash(git push *)"],
+    "deny": ["Read(./.env)", "Read(./.env.local)", "Read(./secrets/**)"]
+  }
+}
+```
+
+Then prove it: ask the agent to open that file and see it refused. Use a file with made-up contents, in case the rule is wrong.
+
+- **Know the gaps.** A rule matches the action as the agent writes it. A script that opens the same file is not caught. Real secrets should not be
+  in the folder at all if they can live elsewhere. ([permission rules](https://code.claude.com/docs/en/permissions))
+- A [hook](https://code.claude.com/docs/en/hooks-guide) runs a command of yours at a fixed moment, such as formatting after each edit, or refusing edits to a
+  folder. It runs with your access, so read any hook you did not write.
+- The [sandbox](https://code.claude.com/docs/en/sandboxing) limits what shell commands can reach. It works on macOS, Linux and WSL2. On Windows
+  outside WSL2 there is none, so do not count on it.
+- Keep the list short. Preferences belong in the rules file, where the agent may use judgement.
+
+Settings change what the agent may do, so show the person the exact lines and let them decide.
+
 ## When existing code already breaks the new rule
 
 Do not switch the rule off in every old place without a word, and do not rewrite everything at once. Count today's cases,

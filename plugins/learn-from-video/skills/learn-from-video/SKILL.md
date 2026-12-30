@@ -31,7 +31,7 @@ Use what is there already. `references/getting-frames.md` has commands, and ways
 - **Captions and description** first: cheap, and often list the tools by name.
 - **Stills:** one at each change of scene, and one every two seconds or so in between. Fast lists flash by, so take more there.
 - **Words on the screen:** go back for sharp stills of every list, command, setting and name. Do not fill in half-read ones from memory.
-- **Speech:** the site's captions, or a transcript made on the PC. Automatic ones get names and numbers wrong: compare with the screen.
+- **Speech:** the site's captions, or a transcript made on your own computer. Automatic ones get names and numbers wrong: compare with the screen.
 
 If the sound could not be had, say so at the top of the notes. Do not write as though you heard it.
 
@@ -66,10 +66,10 @@ From: <title, maker, link, date>. Got: <stills, captions, sound or not>.
 ## Named tools: <real address> / <checked or not>
 ## Claims not proven
 ## Missing or guessed
-## For us: <what fits this project, what does not, and why>
+## For this project: <what fits this project, what does not, and why>
 ```
 
-"For us" is the reason for doing it. Say plainly when a video has nothing useful.
+"For this project" is the reason for doing it. Say plainly when a video has nothing useful.
 
 ## If it becomes a skill or a plan
 

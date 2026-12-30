@@ -17,6 +17,8 @@ reads when the work calls for it.
 | [make-a-game](plugins/make-a-game/skills/make-a-game/SKILL.md) | Builds a game in small steps you can play, and lets automatic players find the faults | "Make me a game about boats in fog" |
 | [review-panel](plugins/review-panel/skills/review-panel/SKILL.md) | Has several separate reviewers look for reasons to say no, then fixes what they prove | "Tear this proposal apart" |
 | [study-a-feature](plugins/study-a-feature/skills/study-a-feature/SKILL.md) | Traces how one feature works, with evidence, so you can explain it or build your own | "How do they do that?" |
+| [project-notebook](plugins/project-notebook/skills/project-notebook/SKILL.md) | Keeps short, linked notes so a new chat knows what was decided, tried and learned | "Note this down for the project" |
+| [weekly-jobs-to-skills](plugins/weekly-jobs-to-skills/skills/weekly-jobs-to-skills/SKILL.md) | Finds the work you repeat and turns it into skills, tested on your real past work | "I do this every week, automate it" |
 
 ## Install
 
@@ -36,6 +38,8 @@ claude plugin install short-videos@builder-skills
 claude plugin install make-a-game@builder-skills
 claude plugin install review-panel@builder-skills
 claude plugin install study-a-feature@builder-skills
+claude plugin install project-notebook@builder-skills
+claude plugin install weekly-jobs-to-skills@builder-skills
 ```
 
 Install only the ones you want. To copy one by hand, put the folder that holds its `SKILL.md` into `.claude/skills/` in

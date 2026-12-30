@@ -22,6 +22,13 @@ moment calls for; they are not a ceremony to perform on every task.
 After two failed attempts at the same fix, stop and question the diagnosis, not the patch. Going back to the last
 working version and starting again is often quicker.
 
+## Stay inside the request
+
+- Change only what the request needs. Every changed line should trace back to it.
+- Something else looks wrong? Say so in a line and leave it. Do not tidy, rename, reformat, upgrade a package or remove a comment on the way past.
+- Before finishing, look at the size of the change. A spelling fix that touches ten files is a fault, however good the other nine edits are.
+- If the request truly cannot be done without a wider change, stop and say why first.
+
 ## The person corrected you
 
 Fix the case in front of you, then ask whether it can happen again. If it can, turn the correction into the
@@ -30,12 +37,13 @@ strongest check that fits:
 | Strength | Use it for |
 |---|---|
 | 1. Make it impossible: a type, a database constraint, removing the bad option | Wrong states and wrong data |
-| 2. Lint rule or automated check in the build | Patterns to ban, such as a function that is always misused |
-| 3. Test | Behaviour that must hold |
-| 4. A line in the rules file | Judgement a machine cannot check |
+| 2. A block in the agent's own settings: a deny rule or a hook | Actions the agent must never take, such as reading a secrets file |
+| 3. Lint rule or automated check in the build | Patterns to ban, such as a function that is always misused |
+| 4. Test | Behaviour that must hold |
+| 5. A line in the rules file | Judgement a machine cannot check |
 
 Start at the top. A line in a rules file is the easiest to write and the weakest, since it can be missed or
-contradicted by the code beside it. Suggest the check and say what it covers; adding tooling or changing the
+contradicted by the code beside it. Writing it in capitals does not make it stronger: if a rule can have no exceptions, it belongs higher up. Suggest the check and say what it covers; adding tooling or changing the
 rules file is the person's decision unless they have already given it. `references/checks.md` has examples.
 
 ## Showing that it works
